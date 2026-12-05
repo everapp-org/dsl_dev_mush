@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Button, Table } from 'reactstrap';
-import { TextFormat, getSortState } from 'react-jhipster';
+import { TextFormat, getSortState, translate } from 'react-jhipster';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSort, faSortDown, faSortUp } from '@fortawesome/free-solid-svg-icons';
 import { APP_LOCAL_DATE_FORMAT } from 'app/config/constants';
@@ -66,7 +66,7 @@ export const MandatoryFieldCheck = () => {
   return (
     <div>
       <h1 id="mandatory-field-check-heading" data-cy="MandatoryFieldCheckHeading">
-        Mandatory Field Checks
+        {translate('mcmsApp.mandatoryFieldCheck.home.title', null, 'Mandatory Field Checks')}
         <div className="d-flex justify-content-end">
           <Button className="me-2" color="info" onClick={handleSyncList} disabled={loading} aria-disabled={loading}>
             <FontAwesomeIcon icon="sync" spin={loading} /> Refresh list

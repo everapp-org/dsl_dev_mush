@@ -3,6 +3,7 @@ import './app.scss';
 import 'app/config/dayjs';
 
 import React, { useEffect } from 'react';
+import { translate } from 'react-jhipster';
 import { Card } from 'reactstrap';
 import { BrowserRouter } from 'react-router-dom';
 import { ToastContainer } from 'react-toastify';
@@ -34,14 +35,16 @@ export const App = () => {
   const ribbonEnv = useAppSelector(state => state.applicationProfile.ribbonEnv);
   const isInProduction = useAppSelector(state => state.applicationProfile.inProduction);
   const isOpenAPIEnabled = useAppSelector(state => state.applicationProfile.isOpenAPIEnabled);
+  // mush-lab: a new language renders the app again with the new texts.
+  const currentLocale = useAppSelector(state => state.locale.currentLocale);
 
   const paddingTop = '60px';
   return (
     <BrowserRouter basename={baseHref}>
       <a href="#app-view-container" className="skip-to-main">
-        Skip to main content
+        {translate('global.skipToMain', null, 'Skip to main content')}
       </a>
-      <div className={`app-container ${isAuthenticated ? 'with-sidebar' : ''}`} style={{ paddingTop }}>
+      <div key={currentLocale} className={`app-container ${isAuthenticated ? 'with-sidebar' : ''}`} style={{ paddingTop }}>
         {/* Feature #271: ARIA live region for screen reader announcements */}
         <div
           id="sr-announcements"

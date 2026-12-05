@@ -9,6 +9,7 @@ import { clearAuthentication } from 'app/shared/reducers/authentication';
 import ErrorBoundary from 'app/shared/error/error-boundary';
 import AppComponent from 'app/app';
 import { loadIcons } from 'app/config/icon-loader';
+import { registerLocale } from 'app/config/translation';
 
 const store = getStore();
 
@@ -31,4 +32,7 @@ const render = Component =>
     </ErrorBoundary>,
   );
 
-render(AppComponent);
+// mush-lab: load the first language before the first render.
+registerLocale(store)
+  .catch(() => undefined)
+  .then(() => render(AppComponent));

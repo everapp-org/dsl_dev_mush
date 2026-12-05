@@ -1,7 +1,7 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Button, Table, Input, Row, Col, FormGroup, Label, Card, CardBody, Alert, UncontrolledTooltip } from 'reactstrap';
-import { TextFormat, getPaginationState, JhiPagination, JhiItemCount } from 'react-jhipster';
+import { TextFormat, getPaginationState, JhiPagination, JhiItemCount, translate } from 'react-jhipster';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSort, faSortDown, faSortUp } from '@fortawesome/free-solid-svg-icons';
 import { APP_LOCAL_DATE_FORMAT, AUTHORITIES } from 'app/config/constants';
@@ -440,7 +440,7 @@ export const Batch = () => {
   return (
     <div>
       <h1 id="batch-heading" data-cy="BatchHeading">
-        Batches
+        {translate('mcmsApp.batch.home.title', null, 'Batches')}
         <div className="d-flex justify-content-end">
           <Button
             className="me-2"

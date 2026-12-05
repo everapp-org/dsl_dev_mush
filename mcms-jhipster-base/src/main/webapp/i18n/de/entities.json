@@ -1,0 +1,139 @@
+{
+  "mcmsApp": {
+    "strain": {
+      "home": {
+        "title": "Stämme"
+      }
+    },
+    "substrateRecipe": {
+      "home": {
+        "title": "Substratrezepte"
+      }
+    },
+    "batch": {
+      "home": {
+        "title": "Chargen"
+      }
+    },
+    "phaseExecution": {
+      "home": {
+        "title": "Phasenausführungen"
+      }
+    },
+    "flushCycle": {
+      "home": {
+        "title": "Erntewellen"
+      }
+    },
+    "harvestRecord": {
+      "home": {
+        "title": "Ernteeinträge"
+      }
+    },
+    "room": {
+      "home": {
+        "title": "Räume"
+      }
+    },
+    "environmentalTarget": {
+      "home": {
+        "title": "Umgebungsziele"
+      }
+    },
+    "sensor": {
+      "home": {
+        "title": "Sensoren"
+      }
+    },
+    "sensorReading": {
+      "home": {
+        "title": "Sensormesswerte"
+      }
+    },
+    "environmentalAlert": {
+      "home": {
+        "title": "Umgebungswarnungen"
+      }
+    },
+    "contaminationEvent": {
+      "home": {
+        "title": "Kontaminationsereignisse"
+      }
+    },
+    "product": {
+      "home": {
+        "title": "Produkte"
+      }
+    },
+    "supplier": {
+      "home": {
+        "title": "Lieferanten"
+      }
+    },
+    "supplyOrder": {
+      "home": {
+        "title": "Bestellungen"
+      }
+    },
+    "supplyOrderLine": {
+      "home": {
+        "title": "Bestellpositionen"
+      }
+    },
+    "customer": {
+      "home": {
+        "title": "Kunden"
+      }
+    },
+    "salesOrder": {
+      "home": {
+        "title": "Verkaufsaufträge"
+      }
+    },
+    "salesOrderLine": {
+      "home": {
+        "title": "Verkaufspositionen"
+      }
+    },
+    "material": {
+      "home": {
+        "title": "Materialien"
+      }
+    },
+    "inventoryLot": {
+      "home": {
+        "title": "Lagerlose"
+      }
+    },
+    "stockMovement": {
+      "home": {
+        "title": "Lagerbewegungen"
+      }
+    },
+    "batchMaterialUsage": {
+      "home": {
+        "title": "Materialverbräuche"
+      }
+    },
+    "costRecord": {
+      "home": {
+        "title": "Kosteneinträge"
+      }
+    },
+    "mandatoryFieldCheck": {
+      "home": {
+        "title": "Pflichtfeldprüfungen"
+      }
+    },
+    "monthlyReport": {
+      "home": {
+        "title": "Monatsberichte"
+      }
+    },
+    "task": {
+      "home": {
+        "title": "Aufgaben"
+      }
+    }
+  }
+}

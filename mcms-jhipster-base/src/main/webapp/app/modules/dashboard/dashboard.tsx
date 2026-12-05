@@ -1,6 +1,7 @@
 import './dashboard.scss';
 
 import React, { useEffect, useState } from 'react';
+import { translate } from 'react-jhipster';
 import { Row, Col, Card, CardBody, CardTitle } from 'reactstrap';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { useAppSelector } from 'app/config/store';
@@ -60,9 +61,9 @@ export const Dashboard = () => {
   return (
     <div className="dashboard-container">
       <h1>
-        <FontAwesomeIcon icon="dashboard" /> Dashboard
+        <FontAwesomeIcon icon="dashboard" /> {translate('home.dashboard.title', null, 'Dashboard')}
       </h1>
-      <p className="lead">Welcome, {account?.firstName || account?.login}!</p>
+      <p className="lead">{translate('home.dashboard.welcome', { name: account?.firstName || account?.login }, 'Welcome!')}</p>
 
       <Row className="mt-4">
         <Col md="3" sm="6" className="mb-4">

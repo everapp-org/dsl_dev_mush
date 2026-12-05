@@ -1,0 +1,32 @@
+{
+  "login": {
+    "title": "Sign in",
+    "form": {
+      "username": {
+        "label": "Username",
+        "placeholder": "Your username",
+        "required": "Username cannot be empty!"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Your password",
+        "required": "Password cannot be empty!"
+      },
+      "rememberme": "Remember me",
+      "button": "Sign in"
+    },
+    "messages": {
+      "error": {
+        "title": "Failed to sign in!",
+        "text": "Please check your credentials and try again."
+      }
+    },
+    "password": {
+      "forgot": "Did you forget your password?"
+    },
+    "register": {
+      "noaccount": "You don't have an account yet?",
+      "link": "Register a new account"
+    }
+  }
+}

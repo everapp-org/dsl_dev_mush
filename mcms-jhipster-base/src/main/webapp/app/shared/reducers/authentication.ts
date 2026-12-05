@@ -3,6 +3,8 @@ import { Storage } from 'react-jhipster';
 import { createAsyncThunk, createSlice } from '@reduxjs/toolkit';
 import { AppThunk } from 'app/config/store';
 import { serializeAxiosError } from './reducer.utils';
+import { setLocale } from './locale';
+import { LOCALE_STORAGE_KEY, languages } from 'app/config/languages';
 
 const AUTH_TOKEN_KEY = 'jhi-authenticationToken';
 
@@ -23,8 +25,16 @@ export type AuthenticationState = Readonly<typeof initialState>;
 
 // Actions
 
-export const getSession = (): AppThunk => (dispatch, getState) => {
-  dispatch(getAccount());
+export const getSession = (): AppThunk => async (dispatch, getState) => {
+  await dispatch(getAccount());
+  // mush-lab: the session language wins, else the langKey of the account.
+  const { account } = getState().authentication;
+  if (account?.langKey) {
+    const langKey = Storage.session.get(LOCALE_STORAGE_KEY, account.langKey);
+    if (languages[langKey] && langKey !== getState().locale.currentLocale) {
+      await dispatch(setLocale(langKey));
+    }
+  }
 };
 
 export const getAccount = createAsyncThunk('authentication/get_account', async () => axios.get<any>('api/account'), {

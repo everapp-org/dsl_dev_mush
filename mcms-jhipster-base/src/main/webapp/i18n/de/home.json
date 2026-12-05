@@ -1,0 +1,15 @@
+{
+  "home": {
+    "title": "Verwaltungssystem für den Pilzanbau",
+    "subtitle": "Verwaltung für den gewerblichen Pilzanbau",
+    "signin": {
+      "please": "Bitte",
+      "link": "melden Sie sich an",
+      "rest": "um das System zu nutzen."
+    },
+    "dashboard": {
+      "title": "Übersicht",
+      "welcome": "Willkommen, {{name}}!"
+    }
+  }
+}

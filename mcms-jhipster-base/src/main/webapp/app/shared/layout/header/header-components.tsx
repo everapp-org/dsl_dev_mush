@@ -1,4 +1,5 @@
 import React from 'react';
+import { translate } from 'react-jhipster';
 
 import { NavItem, NavLink, NavbarBrand } from 'reactstrap';
 import { NavLink as Link } from 'react-router-dom';
@@ -22,7 +23,7 @@ export const Home = () => (
   <NavItem>
     <NavLink tag={Link} to="/" className="d-flex align-items-center">
       <FontAwesomeIcon icon="home" />
-      <span>Home</span>
+      <span>{translate('global.menu.home', null, 'Home')}</span>
     </NavLink>
   </NavItem>
 );

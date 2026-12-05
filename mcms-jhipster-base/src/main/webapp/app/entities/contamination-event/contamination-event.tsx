@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Badge, Button, Table } from 'reactstrap';
-import { TextFormat, getSortState } from 'react-jhipster';
+import { TextFormat, getSortState, translate } from 'react-jhipster';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSort, faSortDown, faSortUp } from '@fortawesome/free-solid-svg-icons';
 import { hasAnyAuthority } from 'app/shared/auth/private-route';
@@ -86,7 +86,7 @@ export const ContaminationEvent = () => {
   return (
     <div>
       <h1 id="contamination-event-heading" data-cy="ContaminationEventHeading">
-        Contamination Events
+        {translate('mcmsApp.contaminationEvent.home.title', null, 'Contamination Events')}
         <div className="d-flex justify-content-end">
           <Button className="me-2" color="info" onClick={handleSyncList} disabled={loading} aria-disabled={loading}>
             <FontAwesomeIcon icon="sync" spin={loading} /> Refresh list

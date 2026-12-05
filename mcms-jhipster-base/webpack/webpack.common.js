@@ -89,6 +89,7 @@ module.exports = async options => {
           DEVELOPMENT: JSON.stringify(development),
           VERSION: JSON.stringify(environment.VERSION),
           SERVER_API_URL: JSON.stringify(environment.SERVER_API_URL),
+          I18N_HASH: JSON.stringify(String(Date.now())),
         }),
         new ESLintPlugin({
           configType: 'flat',
@@ -114,6 +115,12 @@ module.exports = async options => {
             { from: './src/main/webapp/manifest.webapp', to: 'manifest.webapp' },
             // jhipster-needle-add-assets-to-webpack - JHipster will add/remove third-party resources in this array
             { from: './src/main/webapp/robots.txt', to: 'robots.txt' },
+            // mush-lab: merge the i18n files of each language into i18n/<lang>.json
+            ...['en', 'de', 'ar'].map(lang => ({
+              from: `./src/main/webapp/i18n/${lang}/*.json`,
+              to: `i18n/${lang}.json`,
+              transformAll: assets => JSON.stringify(Object.assign({}, ...assets.map(asset => JSON.parse(asset.data.toString())))),
+            })),
           ],
         }),
         new HtmlWebpackPlugin({

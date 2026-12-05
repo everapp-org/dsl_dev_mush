@@ -44,7 +44,7 @@
     ],
     "jhipsterVersion": "8.11.0",
     "jwtSecretKey": "",
-    "languages": ["en"],
+    "languages": ["en", "de", "ar"],
     "lastLiquibaseTimestamp": 1771770636000,
     "messageBroker": false,
     "microfrontend": false,

@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { Button, Table, Badge } from 'reactstrap';
-import { TextFormat, getSortState } from 'react-jhipster';
+import { TextFormat, getSortState, translate } from 'react-jhipster';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faSort, faSortDown, faSortUp } from '@fortawesome/free-solid-svg-icons';
 import { APP_DATE_FORMAT } from 'app/config/constants';
@@ -81,7 +81,7 @@ export const EnvironmentalAlert = () => {
   return (
     <div>
       <h1 id="environmental-alert-heading" data-cy="EnvironmentalAlertHeading">
-        Environmental Alerts
+        {translate('mcmsApp.environmentalAlert.home.title', null, 'Environmental Alerts')}
         <div className="d-flex justify-content-end">
           <Button className="me-2" color="info" onClick={handleSyncList} disabled={loading} aria-disabled={loading}>
             <FontAwesomeIcon icon="sync" spin={loading} /> Refresh list

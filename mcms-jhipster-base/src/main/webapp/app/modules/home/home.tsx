@@ -1,6 +1,7 @@
 import './home.scss';
 
 import React from 'react';
+import { translate } from 'react-jhipster';
 import { Link } from 'react-router-dom';
 
 import { Alert, Col, Row } from 'reactstrap';
@@ -24,17 +25,17 @@ export const Home = () => {
         <span className="hipster rounded" role="img" aria-label="Decorative mushroom cultivation illustration" />
       </Col>
       <Col md="9">
-        <h1 className="display-4">Mushroom Cultivation Management System</h1>
-        <p className="lead">Commercial Mushroom Farming Management</p>
+        <h1 className="display-4">{translate('home.title', null, 'Mushroom Cultivation Management System')}</h1>
+        <p className="lead">{translate('home.subtitle', null, 'Commercial Mushroom Farming Management')}</p>
         <div>
           <Alert color="warning">
-            Please
+            {translate('home.signin.please', null, 'Please')}
             <span>&nbsp;</span>
             <Link to="/login" className="alert-link">
-              sign in
+              {translate('home.signin.link', null, 'sign in')}
             </Link>
             <span>&nbsp;</span>
-            to access the system.
+            {translate('home.signin.rest', null, 'to access the system.')}
           </Alert>
         </div>
       </Col>

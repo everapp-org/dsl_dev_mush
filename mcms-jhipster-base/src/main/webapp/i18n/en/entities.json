@@ -1,0 +1,139 @@
+{
+  "mcmsApp": {
+    "strain": {
+      "home": {
+        "title": "Strains"
+      }
+    },
+    "substrateRecipe": {
+      "home": {
+        "title": "Substrate Recipes"
+      }
+    },
+    "batch": {
+      "home": {
+        "title": "Batches"
+      }
+    },
+    "phaseExecution": {
+      "home": {
+        "title": "Phase Executions"
+      }
+    },
+    "flushCycle": {
+      "home": {
+        "title": "Flush Cycles"
+      }
+    },
+    "harvestRecord": {
+      "home": {
+        "title": "Harvest Records"
+      }
+    },
+    "room": {
+      "home": {
+        "title": "Rooms"
+      }
+    },
+    "environmentalTarget": {
+      "home": {
+        "title": "Environmental Targets"
+      }
+    },
+    "sensor": {
+      "home": {
+        "title": "Sensors"
+      }
+    },
+    "sensorReading": {
+      "home": {
+        "title": "Sensor Readings"
+      }
+    },
+    "environmentalAlert": {
+      "home": {
+        "title": "Environmental Alerts"
+      }
+    },
+    "contaminationEvent": {
+      "home": {
+        "title": "Contamination Events"
+      }
+    },
+    "product": {
+      "home": {
+        "title": "Products"
+      }
+    },
+    "supplier": {
+      "home": {
+        "title": "Suppliers"
+      }
+    },
+    "supplyOrder": {
+      "home": {
+        "title": "Supply Orders"
+      }
+    },
+    "supplyOrderLine": {
+      "home": {
+        "title": "Supply Order Lines"
+      }
+    },
+    "customer": {
+      "home": {
+        "title": "Customers"
+      }
+    },
+    "salesOrder": {
+      "home": {
+        "title": "Sales Orders"
+      }
+    },
+    "salesOrderLine": {
+      "home": {
+        "title": "Sales Order Lines"
+      }
+    },
+    "material": {
+      "home": {
+        "title": "Materials"
+      }
+    },
+    "inventoryLot": {
+      "home": {
+        "title": "Inventory Lots"
+      }
+    },
+    "stockMovement": {
+      "home": {
+        "title": "Stock Movements"
+      }
+    },
+    "batchMaterialUsage": {
+      "home": {
+        "title": "Batch Material Usages"
+      }
+    },
+    "costRecord": {
+      "home": {
+        "title": "Cost Records"
+      }
+    },
+    "mandatoryFieldCheck": {
+      "home": {
+        "title": "Mandatory Field Checks"
+      }
+    },
+    "monthlyReport": {
+      "home": {
+        "title": "Monthly Reports"
+      }
+    },
+    "task": {
+      "home": {
+        "title": "Tasks"
+      }
+    }
+  }
+}

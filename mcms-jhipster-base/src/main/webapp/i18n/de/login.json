@@ -1,0 +1,32 @@
+{
+  "login": {
+    "title": "Anmelden",
+    "form": {
+      "username": {
+        "label": "Benutzername",
+        "placeholder": "Ihr Benutzername",
+        "required": "Der Benutzername darf nicht leer sein!"
+      },
+      "password": {
+        "label": "Passwort",
+        "placeholder": "Ihr Passwort",
+        "required": "Das Passwort darf nicht leer sein!"
+      },
+      "rememberme": "Angemeldet bleiben",
+      "button": "Anmelden"
+    },
+    "messages": {
+      "error": {
+        "title": "Anmeldung fehlgeschlagen!",
+        "text": "Bitte prüfen Sie Ihre Anmeldedaten und versuchen Sie es erneut."
+      }
+    },
+    "password": {
+      "forgot": "Haben Sie Ihr Passwort vergessen?"
+    },
+    "register": {
+      "noaccount": "Sie haben noch kein Konto?",
+      "link": "Ein neues Konto registrieren"
+    }
+  }
+}

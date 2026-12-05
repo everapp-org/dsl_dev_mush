@@ -1,5 +1,5 @@
 import React from 'react';
-import { ValidatedField } from 'react-jhipster';
+import { ValidatedField, translate } from 'react-jhipster';
 import { Alert, Button, Col, Form, ModalBody, ModalFooter, ModalHeader, Row } from 'reactstrap';
 import { Link } from 'react-router-dom';
 import { type FieldError, useForm } from 'react-hook-form';
@@ -34,7 +34,7 @@ const LoginModal = (props: ILoginModalProps) => {
     <FocusTrapModal isOpen={props.showModal} toggle={handleClose} backdrop="static" id="login-page" autoFocus={false}>
       <Form onSubmit={handleLoginSubmit}>
         <ModalHeader id="login-title" data-cy="loginTitle" toggle={handleClose}>
-          Sign in
+          {translate('login.title', null, 'Sign in')}
         </ModalHeader>
         <ModalBody>
           <Row>
@@ -46,19 +46,20 @@ const LoginModal = (props: ILoginModalProps) => {
               ) : null}
               {loginError ? (
                 <Alert color="danger" data-cy="loginError">
-                  <strong>Failed to sign in!</strong> Please check your credentials and try again.
+                  <strong>{translate('login.messages.error.title', null, 'Failed to sign in!')}</strong>{' '}
+                  {translate('login.messages.error.text', null, 'Please check your credentials and try again.')}
                 </Alert>
               ) : null}
             </Col>
             <Col md="12">
               <ValidatedField
                 name="username"
-                label="Username"
-                placeholder="Your username"
+                label={translate('login.form.username.label', null, 'Username')}
+                placeholder={translate('login.form.username.placeholder', null, 'Your username')}
                 required
                 autoFocus
                 data-cy="username"
-                validate={{ required: 'Username cannot be empty!' }}
+                validate={{ required: translate('login.form.username.required', null, 'Username cannot be empty!') }}
                 register={register}
                 error={errors.username as FieldError}
                 isTouched={touchedFields.username}
@@ -66,34 +67,42 @@ const LoginModal = (props: ILoginModalProps) => {
               <ValidatedField
                 name="password"
                 type="password"
-                label="Password"
-                placeholder="Your password"
+                label={translate('login.form.password.label', null, 'Password')}
+                placeholder={translate('login.form.password.placeholder', null, 'Your password')}
                 required
                 data-cy="password"
-                validate={{ required: 'Password cannot be empty!' }}
+                validate={{ required: translate('login.form.password.required', null, 'Password cannot be empty!') }}
                 register={register}
                 error={errors.password as FieldError}
                 isTouched={touchedFields.password}
               />
-              <ValidatedField name="rememberMe" type="checkbox" check label="Remember me" value={true} register={register} />
+              <ValidatedField
+                name="rememberMe"
+                type="checkbox"
+                check
+                label={translate('login.form.rememberme', null, 'Remember me')}
+                value={true}
+                register={register}
+              />
             </Col>
           </Row>
           <div className="mt-1">&nbsp;</div>
           <Alert color="warning">
             <Link to="/account/reset/request" data-cy="forgetYourPasswordSelector">
-              Did you forget your password?
+              {translate('login.password.forgot', null, 'Did you forget your password?')}
             </Link>
           </Alert>
           <Alert color="warning">
-            <span>You don&apos;t have an account yet?</span> <Link to="/account/register">Register a new account</Link>
+            <span>{translate('login.register.noaccount', null, "You don't have an account yet?")}</span>{' '}
+            <Link to="/account/register">{translate('login.register.link', null, 'Register a new account')}</Link>
           </Alert>
         </ModalBody>
         <ModalFooter>
           <Button color="secondary" onClick={handleClose}>
-            Cancel
+            {translate('global.action.cancel', null, 'Cancel')}
           </Button>{' '}
           <Button color="primary" type="submit" data-cy="submit">
-            Sign in
+            {translate('login.form.button', null, 'Sign in')}
           </Button>
         </ModalFooter>
       </Form>

@@ -1,0 +1,15 @@
+{
+  "home": {
+    "title": "Mushroom Cultivation Management System",
+    "subtitle": "Commercial Mushroom Farming Management",
+    "signin": {
+      "please": "Please",
+      "link": "sign in",
+      "rest": "to access the system."
+    },
+    "dashboard": {
+      "title": "Dashboard",
+      "welcome": "Welcome, {{name}}!"
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "mcmsApp": {
+    "strain": {
+      "home": {
+        "title": "السلالات"
+      }
+    },
+    "substrateRecipe": {
+      "home": {
+        "title": "وصفات الركيزة"
+      }
+    },
+    "batch": {
+      "home": {
+        "title": "الدفعات"
+      }
+    },
+    "phaseExecution": {
+      "home": {
+        "title": "تنفيذات المراحل"
+      }
+    },
+    "flushCycle": {
+      "home": {
+        "title": "دورات القطف"
+      }
+    },
+    "harvestRecord": {
+      "home": {
+        "title": "سجلات الحصاد"
+      }
+    },
+    "room": {
+      "home": {
+        "title": "الغرف"
+      }
+    },
+    "environmentalTarget": {
+      "home": {
+        "title": "الأهداف البيئية"
+      }
+    },
+    "sensor": {
+      "home": {
+        "title": "المستشعرات"
+      }
+    },
+    "sensorReading": {
+      "home": {
+        "title": "قراءات المستشعرات"
+      }
+    },
+    "environmentalAlert": {
+      "home": {
+        "title": "التنبيهات البيئية"
+      }
+    },
+    "contaminationEvent": {
+      "home": {
+        "title": "أحداث التلوث"
+      }
+    },
+    "product": {
+      "home": {
+        "title": "المنتجات"
+      }
+    },
+    "supplier": {
+      "home": {
+        "title": "الموردون"
+      }
+    },
+    "supplyOrder": {
+      "home": {
+        "title": "طلبات التوريد"
+      }
+    },
+    "supplyOrderLine": {
+      "home": {
+        "title": "بنود طلبات التوريد"
+      }
+    },
+    "customer": {
+      "home": {
+        "title": "العملاء"
+      }
+    },
+    "salesOrder": {
+      "home": {
+        "title": "طلبات البيع"
+      }
+    },
+    "salesOrderLine": {
+      "home": {
+        "title": "بنود طلبات البيع"
+      }
+    },
+    "material": {
+      "home": {
+        "title": "المواد"
+      }
+    },
+    "inventoryLot": {
+      "home": {
+        "title": "دفعات المخزون"
+      }
+    },
+    "stockMovement": {
+      "home": {
+        "title": "حركات المخزون"
+      }
+    },
+    "batchMaterialUsage": {
+      "home": {
+        "title": "استهلاكات المواد للدفعات"
+      }
+    },
+    "costRecord": {
+      "home": {
+        "title": "سجلات التكاليف"
+      }
+    },
+    "mandatoryFieldCheck": {
+      "home": {
+        "title": "فحوصات الحقول الإلزامية"
+      }
+    },
+    "monthlyReport": {
+      "home": {
+        "title": "التقارير الشهرية"
+      }
+    },
+    "task": {
+      "home": {
+        "title": "المهام"
+      }
+    }
+  }
+}
