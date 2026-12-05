@@ -4,15 +4,15 @@
     "form": {
       "username": {
         "label": "اسم المستخدم",
-        "placeholder": "اسم المستخدم الخاص بك",
+        "placeholder": "أدخل اسم المستخدم",
         "required": "لا يمكن أن يكون اسم المستخدم فارغًا!"
       },
       "password": {
         "label": "كلمة المرور",
-        "placeholder": "كلمة المرور الخاصة بك",
+        "placeholder": "أدخل كلمة المرور",
         "required": "لا يمكن أن تكون كلمة المرور فارغة!"
       },
-      "rememberme": "تذكرني",
+      "rememberme": "أبقني متصلًا",
       "button": "تسجيل الدخول"
     },
     "messages": {

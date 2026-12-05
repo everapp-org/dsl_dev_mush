@@ -33,7 +33,7 @@ const LoginModal = (props: ILoginModalProps) => {
   return (
     <FocusTrapModal isOpen={props.showModal} toggle={handleClose} backdrop="static" id="login-page" autoFocus={false}>
       <Form onSubmit={handleLoginSubmit}>
-        <ModalHeader id="login-title" data-cy="loginTitle" toggle={handleClose}>
+        <ModalHeader id="signin-title" data-cy="signInTitle" tag="h2" toggle={handleClose}>
           {translate('login.title', null, 'Sign in')}
         </ModalHeader>
         <ModalBody>
@@ -55,10 +55,11 @@ const LoginModal = (props: ILoginModalProps) => {
               <ValidatedField
                 name="username"
                 label={translate('login.form.username.label', null, 'Username')}
-                placeholder={translate('login.form.username.placeholder', null, 'Your username')}
+                placeholder={translate('login.form.username.placeholder', null, 'Enter your username')}
                 required
                 autoFocus
-                data-cy="username"
+                id="login-username"
+                data-cy="login-username"
                 validate={{ required: translate('login.form.username.required', null, 'Username cannot be empty!') }}
                 register={register}
                 error={errors.username as FieldError}
@@ -68,9 +69,10 @@ const LoginModal = (props: ILoginModalProps) => {
                 name="password"
                 type="password"
                 label={translate('login.form.password.label', null, 'Password')}
-                placeholder={translate('login.form.password.placeholder', null, 'Your password')}
+                placeholder={translate('login.form.password.placeholder', null, 'Enter your password')}
                 required
-                data-cy="password"
+                id="login-password"
+                data-cy="login-password"
                 validate={{ required: translate('login.form.password.required', null, 'Password cannot be empty!') }}
                 register={register}
                 error={errors.password as FieldError}
@@ -78,9 +80,10 @@ const LoginModal = (props: ILoginModalProps) => {
               />
               <ValidatedField
                 name="rememberMe"
+                data-cy="login-remember-me"
                 type="checkbox"
                 check
-                label={translate('login.form.rememberme', null, 'Remember me')}
+                label={translate('login.form.rememberme', null, 'Keep me signed in')}
                 value={true}
                 register={register}
               />
@@ -101,7 +104,7 @@ const LoginModal = (props: ILoginModalProps) => {
           <Button color="secondary" onClick={handleClose}>
             {translate('global.action.cancel', null, 'Cancel')}
           </Button>{' '}
-          <Button color="primary" type="submit" data-cy="submit">
+          <Button color="primary" type="submit" id="login-submit" data-cy="login-submit">
             {translate('login.form.button', null, 'Sign in')}
           </Button>
         </ModalFooter>

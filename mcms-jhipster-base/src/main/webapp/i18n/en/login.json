@@ -4,15 +4,15 @@
     "form": {
       "username": {
         "label": "Username",
-        "placeholder": "Your username",
+        "placeholder": "Enter your username",
         "required": "Username cannot be empty!"
       },
       "password": {
         "label": "Password",
-        "placeholder": "Your password",
+        "placeholder": "Enter your password",
         "required": "Password cannot be empty!"
       },
-      "rememberme": "Remember me",
+      "rememberme": "Keep me signed in",
       "button": "Sign in"
     },
     "messages": {

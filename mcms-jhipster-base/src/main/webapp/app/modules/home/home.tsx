@@ -25,13 +25,15 @@ export const Home = () => {
         <span className="hipster rounded" role="img" aria-label="Decorative mushroom cultivation illustration" />
       </Col>
       <Col md="9">
-        <h1 className="display-4">{translate('home.title', null, 'Mushroom Cultivation Management System')}</h1>
+        <h1 id="home-title" data-cy="homeTitle" className="display-4">
+          {translate('home.title', null, 'Mushroom Cultivation Management System')}
+        </h1>
         <p className="lead">{translate('home.subtitle', null, 'Commercial Mushroom Farming Management')}</p>
         <div>
           <Alert color="warning">
             {translate('home.signin.please', null, 'Please')}
             <span>&nbsp;</span>
-            <Link to="/login" className="alert-link">
+            <Link to="/login" className="alert-link" data-cy="home-signin-link">
               {translate('home.signin.link', null, 'sign in')}
             </Link>
             <span>&nbsp;</span>

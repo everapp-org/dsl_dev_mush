@@ -8,7 +8,7 @@
       "rest": "to access the system."
     },
     "dashboard": {
-      "title": "Dashboard",
+      "title": "Production overview",
       "welcome": "Welcome, {{name}}!"
     }
   }

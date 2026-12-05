@@ -60,9 +60,9 @@ export const Dashboard = () => {
 
   return (
     <div className="dashboard-container">
-      <h1>
-        <FontAwesomeIcon icon="dashboard" /> {translate('home.dashboard.title', null, 'Dashboard')}
-      </h1>
+      <h2 id="dashboard-heading" data-cy="dashboardHeading" className="dashboard-heading">
+        <FontAwesomeIcon icon="dashboard" /> {translate('home.dashboard.title', null, 'Production overview')}
+      </h2>
       <p className="lead">{translate('home.dashboard.welcome', { name: account?.firstName || account?.login }, 'Welcome!')}</p>
 
       <Row className="mt-4">
