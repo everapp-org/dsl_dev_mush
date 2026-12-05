@@ -1,0 +1,15 @@
+[Unit]
+Description=mush-lab build lab-v1 (dsl_dev_mush derivative) on port 8181
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/src/dsl_dev_mush-lab
+Environment=JAVA=/usr/bin/java
+ExecStart=%h/src/dsl_dev_mush-lab/lab/run.sh 8181
+SuccessExitStatus=143
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
